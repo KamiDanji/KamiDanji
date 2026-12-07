@@ -1,6 +1,6 @@
  <div align="center">
 
-# Danny Devos
+# Danny de Vos
 
 **Software Developer | Game Engine Developer | C++ & Rust**
 
